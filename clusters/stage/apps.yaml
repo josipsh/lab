@@ -12,3 +12,7 @@ spec:
     name: flux-system
   path: ./apps/stage
   prune: true
+  decription:
+    provider: sops
+    secretRef:
+      name: sops-age
