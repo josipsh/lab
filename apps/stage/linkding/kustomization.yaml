@@ -6,3 +6,4 @@ resources:
   - test-secret.yaml
   - cloudflare-tunnel-secret.yaml
   - cloudflared-deployment.yaml
+  - linkding-superuser-creds.yaml
