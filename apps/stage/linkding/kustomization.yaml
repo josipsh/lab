@@ -5,3 +5,4 @@ resources:
   - ../../base/linkding/
   - test-secret.yaml
   - cloudflare-tunnel-secret.yaml
+  - cloudflared-deployment.yaml
