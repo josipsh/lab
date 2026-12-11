@@ -27,7 +27,7 @@ spec:
               valueFrom:
                 secretKeyRef:
                   name: cloudflare-tunnel-credentials
-                  key: cloudflareTunnelToken
+                  key: token
           command:
             # Configures tunnel run parameters
             - cloudflared
