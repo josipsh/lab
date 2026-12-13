@@ -5,6 +5,10 @@ metadata:
   namespace: linkding
 spec:
   ingressClassName: traefik
+  tls:
+    - hosts:
+        - lds.josipsh.dev
+      secretName: josipshdev-tls-secrets
   rules:
     - host: lds.josipsh.dev
       http:

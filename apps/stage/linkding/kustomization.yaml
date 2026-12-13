@@ -8,3 +8,4 @@ resources:
 #  - cloudflared-deployment.yaml
   - linkding-superuser-creds.yaml
   - ingress.yaml
+  - josipshdev-tls-secrets.yaml
