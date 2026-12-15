@@ -24,6 +24,19 @@ spec:
       - paths: ["/metadata/annotations/prometheus-operator-validated"]
         target:
           kind: PrometheusRule
+  valuesFrom:
+    - kind: secret
+      name: grafana-secrets
+      valuesKey: admin-password
+      targetPath: grafana.adminPassword
   values:
     grafana:
-      adminPassword: super-secure-psw
+      ingress:
+        enabled: true
+        ingressClassName: traefik
+        hosts:
+          - grafana.josipsh.dev
+        tls:
+          - hosts:
+              - grafana.josipsh.dev
+            secretName: josipshdev-tls-secrets
