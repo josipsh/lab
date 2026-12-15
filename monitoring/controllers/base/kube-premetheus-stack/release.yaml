@@ -25,7 +25,7 @@ spec:
         target:
           kind: PrometheusRule
   valuesFrom:
-    - kind: secret
+    - kind: Secret
       name: grafana-secrets
       valuesKey: admin-password
       targetPath: grafana.adminPassword
