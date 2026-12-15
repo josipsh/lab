@@ -4,6 +4,7 @@ resources:
   - deployment.yaml
   - namespace.yaml
   - service.yaml
+  - config-map.yaml
   - storage-claim-config.yaml
   - storage-claim-metadata.yaml
   - storage-claim-podcasts.yaml
