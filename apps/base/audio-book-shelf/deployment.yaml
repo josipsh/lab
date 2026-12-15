@@ -20,17 +20,6 @@ spec:
       containers:
         - name: audio-book-shelf
           image: ghcr.io/advplyr/audiobookshelf:2.39.0
-          env:
-            - name: LD_SUPERUSER_NAME
-              valueFrom:
-                secretKeyRef:
-                  name: linkding-superuser-creds
-                  key: LD_SUPERUSER_NAME
-            - name: LD_SUPERUSER_PASSWORD
-              valueFrom:
-                secretKeyRef:
-                  name: linkding-superuser-creds
-                  key: LD_SUPERUSER_PASSWORD
           ports:
             - containerPort: 3005
           securityContext:
