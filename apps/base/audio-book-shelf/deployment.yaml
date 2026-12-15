@@ -22,7 +22,7 @@ spec:
           image: ghcr.io/advplyr/audiobookshelf:2.39.0
           envFrom:
             - configMapRef:
-              name: audio-book-shelf-configmap
+                name: audio-book-shelf-configmap
           ports:
             - containerPort: 3005
           securityContext:
