@@ -12,14 +12,17 @@ spec:
       labels:
         app: audio-book-shelf
     spec:
-      securityContext:
-        fsGroup: 33 # www-data group ID
-        runAsUser: 33 # www-data user ID
-        runAsGroup: 33 # www-data group ID
+#      securityContext:
+#        fsGroup: 33 # www-data group ID
+#        runAsUser: 33 # www-data user ID
+#        runAsGroup: 33 # www-data group ID
 
       containers:
         - name: audio-book-shelf
           image: ghcr.io/advplyr/audiobookshelf:2.39.0
+          env:
+            - name: PORT
+              value: 3005
           ports:
             - containerPort: 3005
           securityContext:
