@@ -3,6 +3,6 @@ kind: Kustomization
 namespace: audio-book-shelf
 resources:
   - ../../base/audio-book-shelf/
-  - cloudflare-tunnel-secret.yaml
+#  - cloudflare-tunnel-secret.yaml
 #  - cloudflared-deployment.yaml
-  - josipshdev-tls-secrets.yaml
+#  - josipshdev-tls-secrets.yaml
