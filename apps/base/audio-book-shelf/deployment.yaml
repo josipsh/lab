@@ -12,17 +12,17 @@ spec:
       labels:
         app: audio-book-shelf
     spec:
-#      securityContext:
-#        fsGroup: 33 # www-data group ID
-#        runAsUser: 33 # www-data user ID
-#        runAsGroup: 33 # www-data group ID
+      securityContext:
+        fsGroup: 1000  # www-data group ID
+        runAsUser: 1000  # www-data user ID
+        runAsGroup: 1000  # www-data group ID
 
       containers:
         - name: audio-book-shelf
           image: ghcr.io/advplyr/audiobookshelf:2.39.0
-          env:
-            - name: PORT
-              value: "3005"
+          envFrom:
+            - configMapRef:
+              name: audio-book-shelf-configmap
           ports:
             - containerPort: 3005
           securityContext:
@@ -32,9 +32,9 @@ spec:
               name: config-data
             - mountPath: /metadata
               name: metadata-data
-            - mountPath: audiobooks
+            - mountPath: /audiobooks
               name: audiobooks-data
-            - mountPath: podcasts
+            - mountPath: /podcasts
               name: podcasts-data
       volumes:
         - name: config-data

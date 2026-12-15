@@ -1,0 +1,6 @@
+piVersion: v1
+kind: ConfigMap
+metadata:
+  name: audio-book-shelf-configmap
+data:
+  PORT: "3005"
