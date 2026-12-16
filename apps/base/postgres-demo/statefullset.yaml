@@ -13,6 +13,10 @@ spec:
       labels:
         app: postgres
     spec:
+      securityContext:
+        fsGroup: 999  # www-data group ID
+        runAsUser: 999  # www-data user ID
+        runAsGroup: 999  # www-data group ID
       containers:
         - name: postgres
           image: postgres:18
@@ -27,6 +31,8 @@ spec:
           envFrom:
             - configMapRef:
                 name: postgres-demo-configmap
+          securityContext:
+            allowPrivilegeEscalation: false
           resources:
             requests:
               cpu: "250m"
