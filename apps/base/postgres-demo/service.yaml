@@ -1,0 +1,23 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: postgres-demo
+spec:
+  ports:
+    - port: 4000
+      targetPort: 5432
+  selector:
+    app: postgres-demo
+  type: ClusterIP
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: postgres-demo-headless
+spec:
+  ports:
+    - port: 4000
+      targetPort: 5432
+  selector:
+    app: postgres-demo
+  type: None
