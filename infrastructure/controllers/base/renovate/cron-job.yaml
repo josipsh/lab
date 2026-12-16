@@ -15,6 +15,12 @@ spec:
               image: renovate/renovate:45-full
               args:
                 - josipsh/lab
+              env:
+                - name: RENOVATE_TOKEN
+                  valueFrom:
+                    secretKeyRef:
+                      name: github-access-token
+                      key: GITHUB_TOKEN
               envFrom:
                 - secretRef:
                     name: renovate-container-env

@@ -3,3 +3,4 @@ kind: Kustomization
 namespace: monitoring
 resources:
   - ../../base/kube-premetheus-stack/
+  - grafana-secrets.yaml
