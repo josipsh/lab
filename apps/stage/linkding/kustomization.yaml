@@ -4,7 +4,7 @@ namespace: linkding
 resources:
   - ../../base/linkding/
   - test-secret.yaml
-  - cloudflare-tunnel-secret.yaml
+  - cloudflare-tunnel-credentials.yaml
 #  - cloudflared-deployment.yaml
   - linkding-superuser-creds.yaml
   - ingress.yaml
