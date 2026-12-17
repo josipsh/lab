@@ -40,22 +40,22 @@ spec:
             limits:
               cpu: "2"
               memory: "2Gi"
-#          readinessProbe:
-#            exec:
-#              command:
-#                - /bin/sh
-#                - -c
-#                - pg_isready -U "$POSTGRES_USER" -d "$POSTGRES_DB"
-#            initialDelaySeconds: 10
-#            periodSeconds: 5
-#          livenessProbe:
-#            exec:
-#              command:
-#                - /bin/sh
-#                - -c
-#                - pg_isready -U "$POSTGRES_USER" -d "$POSTGRES_DB"
-#            initialDelaySeconds: 30
-#            periodSeconds: 10
+          readinessProbe:
+            exec:
+              command:
+                - /bin/sh
+                - -c
+                - pg_isready -U "$POSTGRES_USER" -d "$POSTGRES_DB"
+            initialDelaySeconds: 10
+            periodSeconds: 5
+          livenessProbe:
+            exec:
+              command:
+                - /bin/sh
+                - -c
+                - pg_isready -U "$POSTGRES_USER" -d "$POSTGRES_DB"
+            initialDelaySeconds: 30
+            periodSeconds: 10
           volumeMounts:
             - name: postgres-storage
               mountPath: /var/lib/postgresql
