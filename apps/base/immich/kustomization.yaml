@@ -11,3 +11,4 @@ resources:
   - service-immich.yaml
   - storage-claim-immich.yaml
   - storage-claim-immich-ml-cache.yaml
+  - deployment-ubuntu.yaml
