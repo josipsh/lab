@@ -22,8 +22,6 @@ spec:
                       name: github-access-token
                       key: GITHUB_TOKEN
               envFrom:
-                - secretRef:
-                    name: renovate-container-env
                 - configMapRef:
                     name: renovate-configmap
           restartPolicy: Never
