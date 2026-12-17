@@ -1,0 +1,42 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: immich
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: immich
+  template:
+    metadata:
+      labels:
+        app: immich
+    spec:
+#      securityContext:
+#        fsGroup: 1000  # www-data group ID
+#        runAsUser: 1000  # www-data user ID
+#        runAsGroup: 1000  # www-data group ID
+
+      containers:
+        - name: immich
+          image: ghcr.io/immich-app/immich-server:3.4.3
+          env:
+            - name: POSTGRES_PASSWORD
+              valueFrom:
+                secretKeyRef:
+                  name: postgres-demo-secrets
+                  key: POSTGRES_PASSWORD
+          envFrom:
+            - configMapRef:
+                name: immich-configmap
+          ports:
+            - containerPort: 2283
+#          securityContext:
+#            allowPrivilegeEscalation: false
+          volumeMounts:
+            - mountPath: /data
+              name: immich-data
+      volumes:
+        - name: immich-data
+          persistentVolumeClaim:
+            claimName: immich-data
