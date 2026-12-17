@@ -7,7 +7,7 @@ data:
   DB_USERNAME: admin
   DB_DATABASE_NAME: immich
   DB_HOSTNAME: postgres-demo.postgres-demo.svc.cluster-domain.example
-  DB_PORT: 4000
+  DB_PORT: "4000"
   REDIS_HOSTNAME: redis.immich.svc.cluster-domain.example
-  REDIS_PORT: 4200
+  REDIS_PORT: "4200"
   IMMICH_CONFIG_MACHINE_LEARNING_URLS: '["http://immich-ml.immich.svc.cluster-domain.example:4300"]'
