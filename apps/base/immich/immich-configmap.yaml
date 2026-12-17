@@ -4,6 +4,7 @@ metadata:
   name: immich-configmap
 data:
   IMMICH_VERSION: v3
+  IMMICH_PORT: "2283"
   DB_USERNAME: admin
   DB_DATABASE_NAME: immich
   DB_HOSTNAME: postgres-demo.postgres-demo.svc.cluster-domain.example
