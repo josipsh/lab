@@ -15,3 +15,6 @@ spec:
       containers:
         - name: redis
           image: ubuntu:jammy-20261214.1
+          command:
+            - "sleep"
+            - "6048000"
