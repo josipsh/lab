@@ -19,7 +19,7 @@ spec:
         runAsGroup: 999  # www-data group ID
       containers:
         - name: postgres
-          image: postgres:18
+          image: pgvector/pgvector:18
           ports:
             - containerPort: 5432
           env:
