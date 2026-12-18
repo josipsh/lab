@@ -16,6 +16,8 @@ spec:
         fsGroup: 999  # www-data group ID
         runAsUser: 999  # www-data user ID
         runAsGroup: 999  # www-data group ID
+        appArmorProfile:
+          type: Unconfined
 
       containers:
         - name: redis
