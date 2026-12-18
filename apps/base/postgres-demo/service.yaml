@@ -7,7 +7,7 @@ spec:
     - port: 4000
       targetPort: 5432
   selector:
-    app: postgres-demo
+    app: postgres
   type: ClusterIP
 ---
 apiVersion: v1
@@ -19,5 +19,5 @@ spec:
     - port: 4001
       targetPort: 5432
   selector:
-    app: postgres-demo
+    app: postgres
   ClusterIP: None
