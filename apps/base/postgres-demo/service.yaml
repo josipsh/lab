@@ -16,7 +16,7 @@ metadata:
   name: postgres-demo-headless
 spec:
   ports:
-    - port: 4000
+    - port: 4001
       targetPort: 5432
   selector:
     app: postgres-demo
