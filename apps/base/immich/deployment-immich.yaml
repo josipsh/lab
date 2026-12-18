@@ -24,7 +24,7 @@ spec:
         - name: immich
           image: ghcr.io/immich-app/immich-server:v3.4.3
           env:
-            - name: POSTGRES_PASSWORD
+            - name: DB_PASSWORD
               valueFrom:
                 secretKeyRef:
                   name: postgres-demo-secrets
