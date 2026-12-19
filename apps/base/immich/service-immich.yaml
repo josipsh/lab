@@ -5,6 +5,7 @@ metadata:
 spec:
   ports:
     - port: 4100
+      targetPort: 2283
   selector:
     app: immich
   type: ClusterIP
