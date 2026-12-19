@@ -15,7 +15,6 @@ spec:
       securityContext:
         appArmorProfile:
           type: Unconfined
-      securityContext:
         fsGroup: 1000  # www-data group ID
         runAsUser: 1000  # www-data user ID
         runAsGroup: 1000  # www-data group ID
