@@ -4,5 +4,5 @@ namespace: immich
 resources:
   - ../../base/immich/
   - postgres-demo-secrets.yaml
-#  - cloudflare-tunnel-credentials.yaml
-#  - cloudflared-deployment.yaml
+  - cloudflare-tunnel-credentials.yaml
+  - cloudflared-deployment.yaml
