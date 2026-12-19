@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: immich-ml-configmap
+data:
+  IMMICH_VERSION: v3
+  IMMICH_PORT: "4300"

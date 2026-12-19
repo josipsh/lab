@@ -26,6 +26,9 @@ spec:
             - containerPort: 3003
 #          securityContext:
 #            allowPrivilegeEscalation: false
+          envFrom:
+            - configMapRef:
+                name: immich-ml-configmap
           volumeMounts:
             - mountPath: /cache
               name: cache-data

@@ -3,6 +3,7 @@ kind: Kustomization
 resources:
   - namespace.yaml
   - immich-configmap.yaml
+  - immich-ml-configmap.yaml
   - deployment-immich-ml.yaml
   - deployment-redis.yaml
   - deployment-immich.yaml
