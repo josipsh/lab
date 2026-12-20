@@ -20,10 +20,7 @@ spec:
       containers:
         - name: white-board
           image: excalidraw/excalidraw:latest
-          envFrom:
-            - configMapRef:
-                name: white-board-configmap
           ports:
-            - containerPort: 4500
+            - containerPort: 80
 #          securityContext:
 #            allowPrivilegeEscalation: false

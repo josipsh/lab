@@ -5,6 +5,7 @@ metadata:
 spec:
   ports:
     - port: 4500
+      targetPort: 80
   selector:
     app: white-board
   type: ClusterIP
