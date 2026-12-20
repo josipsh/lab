@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: white-board
+spec:
+  ports:
+    - port: 4500
+  selector:
+    app: white-board
+  type: ClusterIP
